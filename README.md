@@ -2,6 +2,8 @@
 
 <a name="link">Requirements & running</a>
 
+Note: Ai was used for the new clean and webUi but one can role back to the terminal based interface if prefered.
+
 ​A *custom*, *high-performance*, *lightweight* local music player</br>
 written from scratch in C and built for Linux for the time being.</br>
 Designed with a modular architecture and powered by miniaudio.</br>
